@@ -6,7 +6,7 @@ A collection of schematics, BOMs, build notes, and finished results for my custo
 
 ...
 
-## dimorfuzz (25/11/2026)
+## dimorfuzz (21-25/11/2026)
 
 ### Images
 
