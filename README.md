@@ -8,6 +8,10 @@ A collection of schematics, BOMs, build notes, and finished results for my custo
 
 ## dimorfuzz (21-25/11/2026)
 
+demo: 
+
+[Escuchar demo (.wav)](demo/recording_dimorfuzz_1.wav)
+
 ### Images
 
 done:
