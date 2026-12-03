@@ -1,6 +1,10 @@
 # Pedals
 
-## _next_*da orange* 
+A collection of schematics, BOMs, build notes, and finished results for my custom guitar pedal projects.
+
+## _next: da orange _
+
+...
 
 ## dimorfuzz (25/11/2026)
 
