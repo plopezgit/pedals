@@ -10,7 +10,7 @@ A collection of schematics, BOMs, build notes, and finished results for my custo
 
 demo: 
 
-[Escuchar demo (.wav)](demo/recording_dimorfuzz_1.wav)
+[Escuchar demo (.wav)](demos/recording_dimorfuzz_1.wav)
 
 ### Images
 
