@@ -2,9 +2,16 @@
 
 A collection of schematics, BOMs, build notes, and finished results for my custom guitar pedal projects.
 
-## _next: da orange _
+## [prototypes] (https://github.com/users/plopezgit/projects/31/)
 
-...
+### minim tube screamer #6
+
+
+## _next: da orange _ stand by
+
+open and measuring:
+
+![open and measure](images/da orange/open.jpg)
 
 ## dimorfuzz (21-25/11/2026)
 
@@ -14,16 +21,16 @@ demo: [(.wav)](demos/recording_dimorfuzz_1.wav)
 
 done:
 
-![done](images/done.jpg)
+![done](images/dimorfuzz/done.jpg)
 
 test: 
 
-![test](images/test.jpg)
+![test](images/dimorfuzz/test.jpg)
 
 open and measuring:
 
-![open and measure](images/open.jpg)
+![open and measure](images/dimorfuzz/open.jpg)
 
 initial design:
 
-![init design](images/init.jpg)
+![init design](images/dimorfuzz/init.jpg)
