@@ -4,14 +4,14 @@ A collection of schematics, BOMs, build notes, and finished results for my custo
 
 ## [prototypes] (https://github.com/users/plopezgit/projects/31/)
 
-### minim tube screamer #6
+### [minim tube screamer] (#6)
 
 
 ## _next: da orange _ stand by
 
 open and measuring:
 
-![open and measure](images/da orange/open.jpg)
+![open and measure](images/da_orange/open.jpg)
 
 ## dimorfuzz (21-25/11/2026)
 
