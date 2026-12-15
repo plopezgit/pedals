@@ -4,7 +4,7 @@ A collection of schematics, BOMs, build notes, and finished results for my custo
 
 ## [prototypes] (https://github.com/users/plopezgit/projects/31/)
 
-### [minim tube screamer] (#6)
+### minim tube screamer
 
 
 ## _next: da orange _ stand by
