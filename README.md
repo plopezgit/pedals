@@ -4,16 +4,28 @@ A collection of schematics, BOMs, build notes, and finished results for my custo
 
 ## [prototypes] (https://github.com/users/plopezgit/projects/31/)
 
-### minim tube screamer
 
+## BepiColombo (overdrive)
 
-## _next: da orange _ stand by
+done and mixed:
+
+![done](images/bepicolombo/mixed.jpg)
+
+test: 
+
+![test](images/bepicolombo/test.jpg)
+
+open and measuring:
+
+![open and measure](images/bepicolombo/open.jpg)
+
+## da orange (*stand by*)
 
 open and measuring:
 
 ![open and measure](images/da_orange/open.jpg)
 
-## dimorfuzz (21-25/11/2026)
+## Dimorfuzz (21-25/11/2026)
 
 demo: [(.wav)](demos/recording_dimorfuzz_1.wav)
 
