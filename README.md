@@ -5,7 +5,7 @@ A collection of schematics, BOMs, build notes, and finished results for my custo
 ## [prototypes] (https://github.com/users/plopezgit/projects/31/)
 
 
-## BepiColombo (overdrive)
+## BepiColombo (overdrive) (15-17/12/2026)
 
 done and mixed:
 
