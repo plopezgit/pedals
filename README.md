@@ -42,7 +42,7 @@ prototype:
 
 ![proto](images/bepicolombo/proto.jpg)
 
-retrospective notes:
+*after: https://en.wikipedia.org/wiki/BepiColombo*
 
 
 ## Dimorfuzz (21-25/11/2026)
@@ -67,8 +67,10 @@ initial design:
 
 ![init design](images/dimorfuzz/init.jpg)
 
+*after: https://en.wikipedia.org/wiki/Dimorphos*
 
-## da orange (*stand by*)
+
+## DA orange squeezer (compresor) (*stand by*)
 
 open and measuring:
 
