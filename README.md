@@ -9,7 +9,7 @@ Kanban [project](https://github.com/users/plopezgit/projects/31/).
 
 ### Notes 
 
-#### Lernings Bepi Colombo
+#### Learnings Bepi Colombo
 
 - modififcar cantidad de distorsión más ganancia y sustento (r_gain): 
 	- 82K x 2 / + 100k para lead solo
@@ -21,7 +21,7 @@ Kanban [project](https://github.com/users/plopezgit/projects/31/).
 - modificar subgraves: aumentar capacidad de condensador 47nf a 100nf o sumar 147nf
 - modificar brillo bajar resistencia de 500K a 2.2k para tono mas cremosos
 
-#### Lernings generals
+#### Learnings generals
 
 - ...
 
@@ -75,3 +75,10 @@ initial design:
 open and measuring:
 
 ![open and measure](images/da_orange/open.jpg)
+
+
+---
+
+## Components book
+
+soon
