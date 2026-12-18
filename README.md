@@ -28,7 +28,7 @@ Kanban [project](https://github.com/users/plopezgit/projects/31/).
 
 ## BepiColombo (overdrive) (15-17/12/2026)
 
-demo: [(.wav)](demos/recording_bepicolombo_1.wav) + Dimorfuzz
+demo: [(.wav)](demos/recording_bepicolombo_1.wav)
 
 done:
 
