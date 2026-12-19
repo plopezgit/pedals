@@ -30,7 +30,7 @@ Kanban [project](https://github.com/users/plopezgit/projects/31/).
 
 demo: [(.wav)](demos/recording_bepicolombo_1.wav)
 
-r_gain 82K x 2 demo: [(.wav)](demos/recording_bepicolombo_r_gain_164K.wav) 
+r_gain 164K demo: [(.wav)](demos/recording_bepicolombo_r_gain_164K.wav) 
 
 ![done](images/bepicolombo/164K_feature.jpg)
 
