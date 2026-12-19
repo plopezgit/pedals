@@ -12,7 +12,7 @@ Kanban [project](https://github.com/users/plopezgit/projects/31/).
 #### Learnings Bepi Colombo
 
 - modififcar cantidad de distorsión más ganancia y sustento (r_gain): 
-	- 82K x 2 / + 100k para lead solo
+	- 82K x 2 / + 100k para lead solo  
 	- reducir a 10K para clean boost con ligero toque calido
 - cambio de caracter y compresion 
 	- 1n34 x 2 antiparalelo (baja volumen max. comprime y satura dulce y calido)
@@ -29,6 +29,10 @@ Kanban [project](https://github.com/users/plopezgit/projects/31/).
 ## BepiColombo (overdrive) (15-17/12/2026)
 
 demo: [(.wav)](demos/recording_bepicolombo_1.wav)
+
+r_gain 82K x 2 demo: [(.wav)](demos/recording_bepicolombo_r_gain_164K.wav) 
+
+![done](images/bepicolombo/164K_feature.jpg)
 
 done:
 
