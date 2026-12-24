@@ -32,8 +32,6 @@ demo: [(.wav)](demos/recording_bepicolombo_1.wav)
 
 r_gain 164K (82k x 2) demo: [(.wav)](demos/recording_bepicolombo_r_gain_164k.wav) 
 
-![done](images/bepicolombo/164K_feature.jpg)
-
 done:
 
 ![done](images/bepicolombo/done.jpg)
